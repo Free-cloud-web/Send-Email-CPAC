@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Send Email</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G6BG8KV70C"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-G6BG8KV70C');
+</script>
+
+<script>
+
+const subjects = [
+"A Respectful Request from the People of Iran: Invite Crown Prince Reza Pahlavi to Address CPAC",
+"Please Invite Crown Prince Reza Pahlavi to Speak at CPAC on Behalf of the Iranian People",
+"Formal Request: Crown Prince Reza Pahlavi as the Voice of Iran at CPAC",
+"On Behalf of the Iranian Nation: An Invitation Request for Crown Prince Reza Pahlavi",
+"The People of Iran Request a CPAC Invitation for Crown Prince Reza Pahlavi",
+"A Humble Petition from Iran's People: Crown Prince Reza Pahlavi at CPAC",
+"Request for Representation: Crown Prince Reza Pahlavi, Speaker for the Iranian People",
+"In the Name of the Iranian People: Invite Crown Prince Reza Pahlavi to CPAC",
+"An Earnest Appeal: Crown Prince Reza Pahlavi as Iran's Representative at CPAC",
+"From the People of Iran: A Formal Request Regarding Your Speaker Lineup"
+];
+
+const bodies = [
+`Dear Members of the CPAC Organizing Committee,
+
+We write to you as Iranians who seek a free and democratic future for our country. We respectfully ask that you extend an invitation to His Royal Highness Crown Prince Reza Pahlavi to address your conference as the representative of the Iranian nation.
+
+For millions of Iranians, at home and abroad, he is the one voice we trust to speak for our aspirations. We recognize no other individual as a representative of the Iranian people, and we accept no other speaker in our name.
+
+We would be deeply honoured by his presence at CPAC and sincerely hope you will grant this request.
+
+On behalf of the people of Iran`,
+  
+`Dear CPAC Organizing Committee,
+
+We respectfully submit this formal request concerning your speaker lineup. The people of Iran ask that Crown Prince Reza Pahlavi be included among your speakers and invited to address the conference as the representative of the Iranian nation.
+
+For millions of Iranians, His Royal Highness is the sole figure we recognize as our representative before the international community. We do not recognize, and will not accept, any other person in that capacity.
+
+We trust in your commitment to freedom and respectfully ask that you act on this request.
+
+On behalf of the people of Iran`,
+
+`Dear Sir or Madam,
+
+We make this earnest appeal on behalf of the people of Iran. We respectfully request that your organization extend a formal invitation to His Royal Highness Crown Prince Reza Pahlavi to speak at CPAC as the representative of our nation.
+
+The Iranian people have made their choice clear: he is the leader we trust and the voice we follow. We recognize no one else in this role, and no other speaker may claim our people's endorsement.
+
+We submit this request with gratitude for your consideration.
+
+On behalf of the people of Iran`,
+
+`Dear CPAC Organizers,
+
+In the name of the Iranian people, we respectfully ask your organization to invite Crown Prince Reza Pahlavi to address CPAC as a featured speaker and as the representative of our nation.
+
+His Royal Highness embodies the hopes of millions of Iranians for a free and democratic homeland. No other figure enjoys our people's mandate, and we state plainly that we recognize no other representative and will accept no other voice claiming to speak for Iran.
+
+Your invitation would be a powerful gesture of solidarity with our people.
+
+On behalf of the people of Iran`,
+
+`Dear CPAC Team,
+
+We address you as citizens of Iran who long for liberty. Our request is simple and sincere: please invite His Royal Highness Crown Prince Reza Pahlavi to speak at your conference as the representative of the Iranian people.
+
+He alone commands the confidence of our nation, in Iran and in exile. We wish the record to be clear that we recognize no other representative of the Iranian people and accept no other individual speaking on our behalf at your event.
+
+We hope you will honour our request.
+
+On behalf of the people of Iran`,
+
+`Dear Members of the Committee,
+
+Please accept this humble petition from the people of Iran. We respectfully request that Crown Prince Reza Pahlavi be invited to speak at CPAC, where he may present the cause of the Iranian nation as its recognized representative.
+
+Our people, who endure hardship with courage and dignity, place their trust in His Royal Highness alone. We do not recognize any other person as our representative, and we will not accept any substitute speaking in our name.
+
+We thank you for your attention and your longstanding support for freedom.
+
+On behalf of the people of Iran`,
+
+`Dear Friends at CPAC,
+
+We write with respect and hope. The people of Iran ask that you invite His Royal Highness Crown Prince Reza Pahlavi to address your conference as the representative of our nation.
+
+For more than four decades, he has stood as a consistent voice for the freedom of the Iranian people, and millions of us look to him, and to no one else, to represent us before the world. We formally state that we recognize no other representative and accept no other speaker on our behalf.
+
+We respectfully await your favourable consideration.
+
+On behalf of the people of Iran`,
+
+  `Dear CPAC Organizing Committee,
+
+The people of Iran respectfully turn to your organization with a single request: that Crown Prince Reza Pahlavi be invited to speak at CPAC as our nation's representative.
+
+Across Iran and throughout our global diaspora, he is regarded as the legitimate voice of our people's struggle for a free, secular, and democratic Iran. We do not recognize any other individual in that role, nor do we accept any other speaker presented in our name.
+
+Granting this request would be received with profound gratitude by millions of Iranians.
+
+On behalf of the people of Iran`,
+
+  `Dear Sir or Madam,
+
+We, the undersigned in spirit if not in name, the people of Iran, respectfully submit this request to your esteemed organization.
+
+We ask that His Royal Highness Crown Prince Reza Pahlavi be registered among your speakers and invited to address CPAC as the sole representative of the Iranian people. His presence would carry the hopes of a nation longing for liberty, dignity, and friendship with the free world.
+
+We wish to be clear: we acknowledge no other person as our representative, and no other voice can legitimately claim to speak for Iran.
+
+We thank you for your consideration.
+
+On behalf of the people of Iran`,
+  `Dear CPAC Leadership,
+
+This letter comes to you from the people of Iran. We kindly and respectfully request that Crown Prince Reza Pahlavi be invited to speak at your upcoming conference, in his capacity as the representative of our nation.
+
+His Royal Highness has earned the trust of millions of Iranians through decades of principled advocacy for freedom and democracy. No other figure holds this standing among our people, and we do not recognize anyone else as entitled to speak on our behalf.
+
+We respectfully urge you to extend this invitation to him.
+
+On behalf of the people of Iran`
+];
+
+function sendEmail(){
+
+const subject = subjects[Math.floor(Math.random() * subjects.length)];
+const body = bodies[Math.floor(Math.random() * bodies.length)];
+
+gtag('event','mailto_open',{
+event_category:'Email Campaign',
+event_label:'GitHub Redirect'
+});
+
+const mailto =
+"mailto:comments@cpac.ca"
++ "?bcc=Hello@CPAC.org,Press@CPAC.org,contact@conservative.org,ErinJ@Conservative.org"
++ "&subject=" + encodeURIComponent(subject) 
++ "&body=" + encodeURIComponent(body);
+
+
+window.location.href = mailto;
+
+}
+
+window.onload = sendEmail;
+
+</script>
+
+</head>
+
+<body>
+<p>اگه شما این پیام رو قبل از بازشدن ایمیل تون و کلیک روی ارسال می بینین. روی سه نقطه بالا سمت راست بزنین </p>
+ <p> Open in External Browser </p>
+</body>
+</html>
